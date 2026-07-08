@@ -1,0 +1,23 @@
+# Line Number: L-1024-6"-CS-150
+# Drawing Number: ISO-4501-002
+# Revision: B
+# Material Class: ASTM A106 Gr.B / 150#
+# Nominal Pipe Size: 6"
+#
+# Summary -- Pipe Length (m): 45.39
+# Summary -- Fittings: 4
+# Summary -- Flanges: 2
+# Summary -- Valves: 1
+# Summary -- Bolt Sets: 1
+# Summary -- Gaskets: 1
+#
+item_no,category,description,size_nps,schedule_rating,material_spec,end_type,quantity,unit,length_m,confidence,remarks
+1,pipe,Straight Pipe Run,"6""",SCH 40,ASTM A106 Gr.B,BW,45.39,M,45.39,0.9,Mock-generated: total straight run across all segments.
+2,fitting,90 Degree Elbow Long Radius,"6""",SCH 40,ASTM A234 WPB,BW,2.0,EA,0.0,0.85,
+3,fitting,Equal Tee,"6""",SCH 40,ASTM A234 WPB,BW,2.0,EA,0.0,0.8,
+4,flange,Weld Neck Flange,"6""",150#,ASTM A105,RF,2.0,EA,0.0,0.88,
+5,valve,Gate Valve,"6""",150#,ASTM A216 WCB,RF,1.0,EA,0.0,0.75,Valve type estimated from symbol shape.
+6,support,Pipe Shoe Support,"6""",,Carbon Steel,,3.0,EA,0.0,0.7,
+7,field_weld,Field Butt Weld,"6""",SCH 40,,BW,5.0,EA,0.0,0.65,Weld count estimated from visible weld symbols.
+8,gasket,Spiral Wound Gasket,,,,,1.0,EA,0.0,0.5,Derived: 1 gasket per flange pair (1 pairs from 2 flanges).
+9,bolt_set,Stud Bolt Set with Nuts,,,,,1.0,EA,0.0,0.5,Derived: 1 bolt set per flange pair (1 pairs from 2 flanges).

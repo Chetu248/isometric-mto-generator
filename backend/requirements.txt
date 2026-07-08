@@ -1,0 +1,22 @@
+# ---------------------------------------------------------------------------
+# Isometric Drawing -> MTO Generator (Backend)
+# ---------------------------------------------------------------------------
+# Install with:
+#   pip install -r requirements.txt
+# ---------------------------------------------------------------------------
+
+# Web framework
+fastapi==0.139.0
+uvicorn[standard]==0.50.2
+
+# File upload support (required by FastAPI for multipart/form-data)
+python-multipart==0.0.32
+
+# Data validation
+pydantic==2.13.4
+
+# PDF -> image conversion (no external poppler binary required)
+PyMuPDF==1.28.0
+
+# Google Gemini Vision API (current SDK; successor to google-generativeai)
+google-genai==2.10.0

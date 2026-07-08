@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------------------------------------------------------------------------
+   Base theme
+   -------------------------------------------------------------------------- */
+
+body {
+  @apply bg-blueprint-950 text-paper font-body antialiased;
+  background-image:
+    linear-gradient(rgba(103, 232, 249, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(103, 232, 249, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-attachment: fixed;
+}
+
+::selection {
+  @apply bg-linework/30 text-paper;
+}
+
+/* Accessible, visible keyboard focus everywhere — never suppressed. */
+:focus-visible {
+  outline: 2px solid theme("colors.linework.DEFAULT");
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Respect reduced-motion preferences: disable non-essential animation. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Signature element: corner registration marks
+   -------------------------------------------------------------------------- */
+
+/**
+ * Echoes the datum/center marks found on real isometric piping drawings.
+ * Applied to the drawing preview panel and available as a utility class
+ * for section headers. Kept restrained — this is the one recurring
+ * distinctive device, not layered onto every element.
+ */
+.registration-marks {
+  position: relative;
+}
+
+.registration-marks::before,
+.registration-marks::after,
+.registration-marks > .reg-mark-br,
+.registration-marks > .reg-mark-bl {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+}
+
+.registration-marks::before {
+  top: -1px;
+  left: -1px;
+  border-top: 2px solid theme("colors.linework.DEFAULT");
+  border-left: 2px solid theme("colors.linework.DEFAULT");
+  opacity: 0.7;
+}
+
+.registration-marks::after {
+  top: -1px;
+  right: -1px;
+  border-top: 2px solid theme("colors.linework.DEFAULT");
+  border-right: 2px solid theme("colors.linework.DEFAULT");
+  opacity: 0.7;
+}
+
+/* ---------------------------------------------------------------------------
+   Scrollbar styling (webkit) to match the blueprint theme
+   -------------------------------------------------------------------------- */
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-blueprint-900;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-blueprint-700 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-blueprint-600;
+}
